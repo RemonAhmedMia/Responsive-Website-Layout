@@ -6,3 +6,19 @@
     /* grid-template-columns: 200px 200px 200px; joto ta likhbo toto vagh e vagh hoiye jabe */
     grid-template-columns: repeat(2, 200px);
 }
+
+.calender {
+    display: grid;
+    grid-template-columns: repeat(7 , 1fr);
+    gap: 20px;
+}
+
+.box {
+    background: aqua;
+    height: 50px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
