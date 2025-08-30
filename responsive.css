@@ -1,5 +1,15 @@
+/* Small Device===== */
 @media screen and (max-width: 576px){
     .food-item {
         grid-template-columns: repeat(1 , 1fr);
+        text-align: center;
+    }
+}
+
+/* Medium Device======== */
+
+@media screen and (min-width: 577px) and (max-width: 992px) {
+    .food-item {
+        grid-template-columns: repeat(2 , 1fr);
     }
 }
