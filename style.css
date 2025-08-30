@@ -22,3 +22,17 @@
     justify-content: center;
     
 }
+
+/* Meadia Query================= */
+
+.food-item {
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 20px;
+}
+
+.food {
+    border: 1px solid green;
+    padding: 30px;
+}
+
